@@ -1,5 +1,9 @@
 # UI-PAGE-4 🍔
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-GitHub_Pages-22c55e?style=for-the-badge&logo=githubpages&logoColor=white)](https://sachin07-a.github.io/UI-PAGE-4/)
+
+🔗 **Live Link:** [https://sachin07-a.github.io/UI-PAGE-4/](https://sachin07-a.github.io/UI-PAGE-4/)
+
 ![Swiggy Landing Page Preview](./preview.png)
 
 A pixel-aligned recreation of the **Swiggy** landing page UI built from scratch using **HTML5** and **Tailwind CSS**.
